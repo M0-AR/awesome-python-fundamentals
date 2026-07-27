@@ -12,7 +12,6 @@
 - [Practice Platforms](#practice-platforms)
 - [Community Resources](#community-resources)
 - [Related Awesome Lists](#related-awesome-lists)
-- [Contributing](#contributing)
 
 ## Official Documentation
 
