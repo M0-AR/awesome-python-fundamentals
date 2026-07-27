@@ -2,8 +2,6 @@
 
 > A curated list of the best Python learning resources for absolute beginners.
 
-*You can also view the [list of contributing guidelines](contributing.md).*
-
 ## Contents
 
 - [Official Documentation](#official-documentation)
@@ -14,6 +12,7 @@
 - [Practice Platforms](#practice-platforms)
 - [Community Resources](#community-resources)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contributing](#contributing)
 
 ## Official Documentation
 
@@ -46,7 +45,6 @@
 - [Python Crash Course](https://ehmatthes.github.io/pcc_3e/) - Beginner book with "Try It Yourself" exercises and hands-on projects.
 - [Learning Python](https://learning-python.com/) - Comprehensive guide to Python fundamentals.
 - [Invent Your Own Computer Games with Python](https://inventwithpython.com/) - Free online book teaching Python through game development.
-- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) - Practical programming for total beginners, free online.
 - [Python for Beginners](https://www.python.org/about/gettingstarted/) - Official Python.org getting started guide.
 
 ## Cheatsheets
@@ -65,7 +63,7 @@
 ## Community Resources
 
 - [Python Discord](https://discord.gg/python) - Active community with 100K+ members for help and discussions.
-- [Reddit r/learnpython](https://www.reddit.com/r/learnpython/) - subreddit for learning Python with helpful community.
+- [Reddit r/learnpython](https://www.reddit.com/r/learnpython/) - Subreddit for learning Python with helpful community.
 - [Stack Overflow Python](https://stackoverflow.com/questions/tagged/python) - Q&A platform for specific Python questions.
 - [Python.org Community](https://www.python.org/community/) - Official Python community channels and resources.
 
@@ -78,9 +76,3 @@
 ## Contributing
 
 Contributions welcome! Please read the [contributing guidelines](contributing.md) first.
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the contributors have waived all copyright and related rights to this work.
